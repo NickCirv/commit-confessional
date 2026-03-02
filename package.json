@@ -1,0 +1,10 @@
+{
+  "name": "commit-confessional",
+  "version": "1.0.0",
+  "description": "Bless me Father, for I have force-pushed to main. Analyzes your git sins and assigns penance.",
+  "type": "module",
+  "bin": { "confess": "./index.js" },
+  "keywords": ["git", "funny", "developer-tools", "cli"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
